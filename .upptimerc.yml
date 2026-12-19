@@ -8,6 +8,16 @@ sites:
     url: https://heretocelebrate.com/api/health
     expectedStatusCodes:
       - 200
+  # Community Lacrosse (gmgordon/community-lacrosse, infra/linode): same Linode.
+  - name: Community Lacrosse
+    url: https://communitylacrosse.com/
+    expectedStatusCodes:
+      - 200
+  # Staging sits behind a login, so 401 means it is up.
+  - name: Community Lacrosse staging
+    url: https://staging.communitylacrosse.com/
+    expectedStatusCodes:
+      - 401
 
 assignees:
   - gmgordon
